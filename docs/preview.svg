@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 560" width="320" height="560" role="img" aria-label="GlassSpeaker 界面示意">
+  <defs>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101219"/>
+      <stop offset="1" stop-color="#241f2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.6">
+      <stop offset="0" stop-color="#5b7cff" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#5b7cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c2f3d" stop-opacity="0.88"/>
+      <stop offset="1" stop-color="#1b1d26" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a9efa"/>
+      <stop offset="1" stop-color="#a88afa"/>
+    </linearGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="320" height="560" fill="url(#desk)"/>
+  <rect width="320" height="560" fill="url(#glow)"/>
+  <circle cx="236" cy="470" r="70" fill="#8a5cf6" opacity="0.22" filter="url(#soft)"/>
+
+  <!-- 胶囊窗口：64×220 的内容区，四周 12px 透明边 -->
+  <g>
+    <rect x="96" y="60" width="128" height="440" rx="64" fill="url(#glass)"/>
+    <rect x="96.75" y="60.75" width="126.5" height="438.5" rx="63.25" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.5"/>
+    <path d="M160 61.5c-33.7 0-61.2 26-63.2 59 12-14 36-23 63.2-23s51.2 9 63.2 23c-2-33-29.5-59-63.2-59z" fill="#ffffff" opacity="0.07"/>
+
+    <!-- 电平：5 根，已连接 -->
+    <g fill="url(#accent)">
+      <rect x="122" y="196" width="10" height="44" rx="5" opacity="0.55"/>
+      <rect x="139" y="176" width="10" height="84" rx="5" opacity="0.8"/>
+      <rect x="156" y="156" width="10" height="124" rx="5"/>
+      <rect x="173" y="176" width="10" height="84" rx="5" opacity="0.8"/>
+      <rect x="190" y="196" width="10" height="44" rx="5" opacity="0.55"/>
+    </g>
+
+    <!-- 电源按钮：已连接 = 实心 + 光晕 -->
+    <circle cx="160" cy="404" r="40" fill="url(#accent)" opacity="0.30" filter="url(#soft)"/>
+    <circle cx="160" cy="404" r="33" fill="url(#accent)"/>
+    <circle cx="160" cy="404" r="33" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+    <g fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round">
+      <path d="M148.5 396.5a16 16 0 1 0 23 0"/>
+      <path d="M160 386v13"/>
+    </g>
+  </g>
+
+  <text x="160" y="534" text-anchor="middle" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" fill="#ffffff" fill-opacity="0.45">88 × 244 ｜ 界面示意（非截图）</text>
+</svg>
